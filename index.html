@@ -1,42 +1,42 @@
-<!-- 📁 index.html：W14 個人頁範本（現在照貼；✏️ 的行 Part 2 再改） -->
+<!-- 📁 index.html：W14 個人頁完成版（林小美的範例） -->
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <!-- ═══【1】基本設定（不用改） ═══ -->
+  <!-- ═══【1】基本設定：中文編碼、手機縮放（不用改） ═══ -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- ═══【2】分頁標題＋搜尋結果的說明 ═══ -->
-  <title>你的名字｜互動設計作品</title> <!-- ✏️ -->
-  <meta name="description" content="一句話介紹"> <!-- ✏️ -->
+  <title>林小美｜互動設計作品</title> <!-- ✏️ -->
+  <meta name="description" content="多媒體動畫系，做會動的網頁小作品。"> <!-- ✏️ -->
 
-  <!-- ═══【3】分享預覽名片（Part 2 再介紹） ═══ -->
-  <meta property="og:title" content="你的名字｜互動設計作品"> <!-- ✏️ -->
-  <meta property="og:description" content="一句話介紹"> <!-- ✏️ -->
+  <!-- ═══【3】分享預覽名片（LINE、Facebook 讀這幾行）：og:image、og:url 要完整網址 ═══ -->
+  <meta property="og:title" content="林小美｜互動設計作品"> <!-- ✏️ -->
+  <meta property="og:description" content="多媒體動畫系，做會動的網頁小作品。"> <!-- ✏️ -->
   <meta property="og:image" content="https://placehold.co/1200x630/png?text=Portfolio">
-  <meta property="og:url" content="https://帳號.github.io/"> <!-- ✏️ -->
+  <meta property="og:url" content="https://linxiaomei.github.io/"> <!-- ✏️ 帳號全部小寫 -->
   <meta property="og:type" content="website">
 
-  <!-- ═══【4】分頁小圖示 ═══ -->
+  <!-- ═══【4】分頁小圖示（選做：把 🎨 換成你喜歡的 emoji） ═══ -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎨</text></svg>">
 
-  <!-- ═══【5】載入樣式和程式 ═══ -->
-  <link rel="stylesheet" href="assets/css/Style.css">
-  <script src="assets/JS/main.js" defer></script>
+  <!-- ═══【5】載入樣式和程式：檔名大小寫要和檔案一模一樣 ═══ -->
+  <link rel="stylesheet" href="assets/css/style.css"> <!-- ✅ 步驟 3：S 改小寫 -->
+  <script src="assets/js/main.js" defer></script> <!-- ✅ 步驟 3：JS 改小寫 -->
 </head>
 <body>
-  <!-- ═══【6】頁首：名字、介紹、複製按鈕 ═══ -->
+  <!-- ═══【6】頁首：名字、介紹、複製按鈕（id="copy-btn" 給 main.js 找） ═══ -->
   <header class="hero">
-    <h1>你的名字</h1> <!-- ✏️ -->
-    <p class="intro">一句話介紹</p> <!-- ✏️ -->
+    <h1>林小美</h1> <!-- ✏️ -->
+    <p class="intro">多媒體動畫系，做會動的網頁小作品。</p> <!-- ✏️ -->
     <button type="button" id="copy-btn" class="copy-btn">複製這個網址</button>
   </header>
 
-  <!-- ═══【7】主要內容：關於我、期末作品集 ═══ -->
+  <!-- ═══【7】主要內容：關於我、期末作品集（W15 換成連結） ═══ -->
   <main>
     <section id="about">
       <h2>關於我</h2>
-      <p>兩三句話介紹自己：喜歡做什麼、想做出什麼樣的作品。</p> <!-- ✏️ -->
+      <p>喜歡把插畫變成可以互動的網頁，期末想做一個會回應訪客的作品集。</p> <!-- ✏️ -->
     </section>
     <section id="portfolio">
       <h2>期末作品集</h2>
@@ -44,7 +44,7 @@
     </section>
   </main>
 
-  <!-- ═══【8】頁尾：年份由 main.js 自動填 ═══ -->
+  <!-- ═══【8】頁尾：年份由 main.js 自動填進 id="year" ═══ -->
   <footer>© <span id="year"></span> 個人頁</footer>
 </body>
 </html>
