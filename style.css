@@ -1,0 +1,333 @@
+/* ===== ① 網站顏色設定 ===== */
+
+:root {
+    --bg-color: #f8f5f0;
+    --main-color: #8b6f70;
+    --text-color: #333333;
+    --card-color: #ffffff;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: Arial, "Noto Sans TC", sans-serif;
+}
+
+body.lightbox-open {
+    overflow: hidden;
+}
+
+/* ===== ② 頁首 Flexbox ===== */
+
+header {
+    background-color: #f8f5f0;
+    padding: 8px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+}
+
+header h1 {
+     color: var(--main-color);
+    font-size: 22px;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+nav a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--main-color);
+}
+
+.menu-toggle,
+.menu-close {
+    display: none;
+}
+
+/* ===== ③ 主要內容 ===== */
+
+main {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+section {
+    padding: 60px 0;
+    scroll-margin-top: 100px;
+}
+
+h2 {
+    color: var(--main-color);
+    font-size: clamp(24px, 3vw, 36px);
+}
+
+/* ===== ④ 首頁介紹 ===== */
+
+.intro {
+    text-align: center;
+    padding: 10vw 0;
+}
+
+.intro h2 {
+    font-size: clamp(28px, 5vw, 56px);
+}
+
+.intro p {
+    font-size: clamp(14px, 1.5vw, 18px);
+}
+
+/* ===== ⑤ 圖片設定 ===== */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.work-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: zoom-in;
+}
+
+.work-card img:focus-visible {
+    outline: 2px solid var(--main-color);
+    outline-offset: 4px;
+}
+
+/* ===== ⑩ 圖片燈箱 ===== */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(25, 22, 24, 0.88);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .25s, visibility 0s linear .25s;
+}
+
+.lightbox.is-open {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity .25s, visibility 0s;
+}
+
+.lightbox-content {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    width: min(1000px, 82vw);
+    max-height: 86vh;
+    padding: 28px;
+    background-color: var(--bg-color);
+}
+
+.lightbox-image {
+    width: 65%;
+    max-height: calc(86vh - 56px);
+    object-fit: contain;
+}
+
+.lightbox-info {
+    flex: 1;
+    text-align: center;
+}
+
+.lightbox-info h2 {
+    color: var(--main-color);
+}
+
+.lightbox-label {
+    color: var(--main-color);
+}
+
+.lightbox-description {
+    line-height: 1.8;
+}
+
+.lightbox-close,
+.lightbox-previous,
+.lightbox-next {
+    position: absolute;
+    border: 0;
+    background: transparent;
+    color: var(--bg-color);
+    cursor: pointer;
+    font-size: 36px;
+}
+
+.lightbox-close {
+    top: 16px;
+    right: 24px;
+}
+
+.lightbox-previous {
+    left: 20px;
+}
+
+.lightbox-next {
+    right: 20px;
+}
+
+/* ===== ⑥ Grid 自動排列作品牆 ===== */
+
+.works-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+
+    gap: 24px;
+}
+
+.work-card {
+    background-color: var(--card-color);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.work-card h3 {
+    color: var(--main-color);
+}
+
+/* ===== ⑦ 聯絡方式 ===== */
+
+.contact {
+    text-align: center;
+    min-height: 40vh;
+}
+
+/* ===== ⑧ 頁尾 ===== */
+
+footer {
+    background-color: var(--main-color);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* ===== ⑨ 手機版調整 ===== */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .intro {
+        padding: 80px 0;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    header nav {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 240px;
+        z-index: 100;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 96px;
+        background-color: var(--card-color);
+        transform: translateX(100%);
+        visibility: hidden;
+        transition: transform .3s, visibility .3s;
+    }
+
+    header nav.is-open {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .menu-close {
+        display: block;
+        position: absolute;
+        top: 12px;
+        left: 12px;
+    }
+
+    .lightbox-content {
+        flex-direction: column;
+        gap: 16px;
+        width: calc(100% - 88px);
+        max-height: 86vh;
+        padding: 16px;
+        overflow-y: auto;
+    }
+
+    .lightbox-image {
+        width: 100%;
+        max-height: 58vh;
+    }
+
+    .lightbox-info h2 {
+        margin: 0 0 8px;
+    }
+
+    .lightbox-label {
+        margin: 0 0 4px;
+    }
+
+    .lightbox-description {
+        margin: 0;
+    }
+
+    .lightbox-previous {
+        left: 4px;
+    }
+
+    .lightbox-next {
+        right: 4px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    header nav,
+    .lightbox {
+        transition: none;
+    }
+}

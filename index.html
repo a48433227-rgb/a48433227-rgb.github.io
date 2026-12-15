@@ -1,50 +1,89 @@
-<!-- 📁 index.html：W14 個人頁完成版（林小美的範例） -->
+
 <!DOCTYPE html>
 <html lang="zh-Hant">
+
 <head>
-  <!-- ═══【1】基本設定：中文編碼、手機縮放（不用改） ═══ -->
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- ═══【2】分頁標題＋搜尋結果的說明 ═══ -->
-  <title>林小美｜互動設計作品</title> <!-- ✏️ -->
-  <meta name="description" content="多媒體動畫系，做會動的網頁小作品。"> <!-- ✏️ -->
+    <title>草本薰｜Illustration Portfolio</title>
 
-  <!-- ═══【3】分享預覽名片（LINE、Facebook 讀這幾行）：og:image、og:url 要完整網址 ═══ -->
-  <meta property="og:title" content="林小美｜互動設計作品"> <!-- ✏️ -->
-  <meta property="og:description" content="多媒體動畫系，做會動的網頁小作品。"> <!-- ✏️ -->
-  <meta property="og:image" content="https://placehold.co/1200x630/png?text=Portfolio">
-  <meta property="og:url" content="https://linxiaomei.github.io/"> <!-- ✏️ 帳號全部小寫 -->
-  <meta property="og:type" content="website">
-
-  <!-- ═══【4】分頁小圖示（選做：把 🎨 換成你喜歡的 emoji） ═══ -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎨</text></svg>">
-
-  <!-- ═══【5】載入樣式和程式：檔名大小寫要和檔案一模一樣 ═══ -->
-  <link rel="stylesheet" href="assets/css/style.css"> <!-- ✅ 步驟 3：S 改小寫 -->
-  <script src="assets/js/main.js" defer></script> <!-- ✅ 步驟 3：JS 改小寫 -->
+    <link rel="stylesheet" href="style.css">
+    <script src="js/main.js" defer></script>
 </head>
+
 <body>
-  <!-- ═══【6】頁首：名字、介紹、複製按鈕（id="copy-btn" 給 main.js 找） ═══ -->
-  <header class="hero">
-    <h1>林小美</h1> <!-- ✏️ -->
-    <p class="intro">多媒體動畫系，做會動的網頁小作品。</p> <!-- ✏️ -->
-    <button type="button" id="copy-btn" class="copy-btn">複製這個網址</button>
-  </header>
 
-  <!-- ═══【7】主要內容：關於我、期末作品集（W15 換成連結） ═══ -->
-  <main>
-    <section id="about">
-      <h2>關於我</h2>
-      <p>喜歡把插畫變成可以互動的網頁，期末想做一個會回應訪客的作品集。</p> <!-- ✏️ -->
-    </section>
-    <section id="portfolio">
-      <h2>期末作品集</h2>
-      <p class="note">整理中，W15 公開。</p>
-    </section>
-  </main>
+    <!-- 頁首 -->
+    <header>
+        <h1>草本薰</h1>
 
-  <!-- ═══【8】頁尾：年份由 main.js 自動填進 id="year" ═══ -->
-  <footer>© <span id="year"></span> 個人頁</footer>
+        <button class="menu-toggle" aria-expanded="false">☰ 選單</button>
+        <nav>
+            <button class="menu-close" aria-label="關閉選單">✕</button>
+            <a href="#about">關於我</a>
+            <a href="#works">作品集</a>
+            <a href="#contact">聯絡方式</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- 個人介紹 -->
+        <section class="intro" id="about">
+            <h2>Illustration Portfolio</h2>
+            <p>你好，我是草本薰，一位喜歡插畫與角色設計的創作者。</p>
+            <p>歡迎來到我的作品集。</p>
+        </section>
+
+        <!-- 插畫作品 -->
+        <section id="works">
+
+            <h2>Selected Works｜精選作品</h2>
+
+            <div class="works-grid">
+
+                <article class="work-card">
+                    <img src="images/work1.jpg" alt="插畫作品一">
+                    <h3>Illustration 01</h3>
+                    <p>角色插畫作品</p>
+                </article>
+
+                <article class="work-card">
+                    <img src="images/work2.jpg" alt="插畫作品二">
+                    <h3>Illustration 02</h3>
+                    <p>原創角色設計</p>
+                </article>
+
+                <article class="work-card">
+                    <img src="images/work3.jpg" alt="插畫作品三">
+                    <h3>Illustration 03</h3>
+                    <p>商業插畫作品</p>
+                </article>
+
+                <article class="work-card">
+                    <img src="images/work4.jpg" alt="插畫作品四">
+                    <h3>Illustration 04</h3>
+                    <p>個人創作</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- 聯絡方式 -->
+        <section id="contact" class="contact">
+            <h2>Contact｜聯絡方式</h2>
+            <p>Instagram：你的帳號</p>
+            <p>Email：你的信箱</p>
+        </section>
+
+    </main>
+
+    <!-- 頁尾 -->
+    <footer>
+        <p>© 2026 草本薰 Illustration Portfolio</p>
+    </footer>
+
 </body>
 </html>
