@@ -1,0 +1,50 @@
+<!-- 📁 index.html：W14 個人頁範本（現在照貼；✏️ 的行 Part 2 再改） -->
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <!-- ═══【1】基本設定（不用改） ═══ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ═══【2】分頁標題＋搜尋結果的說明 ═══ -->
+  <title>你的名字｜互動設計作品</title> <!-- ✏️ -->
+  <meta name="description" content="一句話介紹"> <!-- ✏️ -->
+
+  <!-- ═══【3】分享預覽名片（Part 2 再介紹） ═══ -->
+  <meta property="og:title" content="你的名字｜互動設計作品"> <!-- ✏️ -->
+  <meta property="og:description" content="一句話介紹"> <!-- ✏️ -->
+  <meta property="og:image" content="https://placehold.co/1200x630/png?text=Portfolio">
+  <meta property="og:url" content="https://帳號.github.io/"> <!-- ✏️ -->
+  <meta property="og:type" content="website">
+
+  <!-- ═══【4】分頁小圖示 ═══ -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎨</text></svg>">
+
+  <!-- ═══【5】載入樣式和程式 ═══ -->
+  <link rel="stylesheet" href="assets/css/Style.css">
+  <script src="assets/JS/main.js" defer></script>
+</head>
+<body>
+  <!-- ═══【6】頁首：名字、介紹、複製按鈕 ═══ -->
+  <header class="hero">
+    <h1>你的名字</h1> <!-- ✏️ -->
+    <p class="intro">一句話介紹</p> <!-- ✏️ -->
+    <button type="button" id="copy-btn" class="copy-btn">複製這個網址</button>
+  </header>
+
+  <!-- ═══【7】主要內容：關於我、期末作品集 ═══ -->
+  <main>
+    <section id="about">
+      <h2>關於我</h2>
+      <p>兩三句話介紹自己：喜歡做什麼、想做出什麼樣的作品。</p> <!-- ✏️ -->
+    </section>
+    <section id="portfolio">
+      <h2>期末作品集</h2>
+      <p class="note">整理中，W15 公開。</p>
+    </section>
+  </main>
+
+  <!-- ═══【8】頁尾：年份由 main.js 自動填 ═══ -->
+  <footer>© <span id="year"></span> 個人頁</footer>
+</body>
+</html>
