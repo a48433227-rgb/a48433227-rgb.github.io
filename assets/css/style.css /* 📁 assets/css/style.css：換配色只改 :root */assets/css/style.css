@@ -1,0 +1,45 @@
+/* 📁 assets/css/style.css：換配色只改 :root */
+:root {
+  --bg-page: #f8fafc;
+  --bg-hero: #0f172a;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --text-on-hero: #f8fafc;
+  --accent-main: #2563eb;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.7;
+}
+
+.hero {
+  padding: 64px 24px 48px;
+  text-align: center;
+  background-color: var(--bg-hero);
+  color: var(--text-on-hero);
+}
+.hero h1 { margin: 0; font-size: 40px; }
+.intro { margin: 8px 0 24px; opacity: 0.85; }
+
+.copy-btn {
+  padding: 8px 20px;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--accent-main);
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+.note { color: var(--text-muted); }
+footer { padding: 24px; text-align: center; color: var(--text-muted); font-size: 14px; }
+
+@media (max-width: 767px) {
+  .hero { padding: 48px 16px 32px; }
+  .hero h1 { font-size: 30px; }
+}
